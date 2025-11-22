@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<!--
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+-->
+<html>
+    <head>
+        <title>Add New User</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <h1>Add New User</h1>
+            
+            <form action="AddUserServlet" method="post">
+                <div class="form-row">
+                    <div class="form-column">
+                        <div class="input-group">
+                            <label>NAME</label>
+                            <input type="text" name="name" maxlength="50" required>
+                        </div>
+                        <div class="input-group">
+                            <label>STUDENT ID</label>
+                            <input type="text" name="studentID" maxlength="20" required>
+                        </div>
+                        <div class="input-group">
+                            <label>PROGRAM</label>
+                            <input type="text" name="program" maxlength="20" required>
+                        </div>
+                        <div class="input-group">
+                            <label>EMAIL</label>
+                            <input type="email" name="email" maxlength="20" required>
+                        </div>
+                    </div>
+                    <div class="form-column">
+                        <div class="input-group">
+                            <label>HOBBIES</label>
+                            <textarea name="hobbies" rows="4" maxlength="50" required></textarea>
+                        </div>
+
+                        <div class="input-group">
+                            <label>SELF-INTRODUCTION</label>
+                            <textarea name="selfIntro" rows="4" maxlength="100" required></textarea>
+                        </div>
+
+                    </div>
+                </div>
+                
+                <div style="display:flex; gap:15px;">
+                    <a href="list_user.jsp" class="btn">Back</a>
+                    <input type="submit" value="Add User">
+                </div>
+            </form>
+        </div>
+
+    </body>
+</html>
